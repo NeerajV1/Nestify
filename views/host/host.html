@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Host Dashboard - Airbnb</title>
+    <link rel="stylesheet" href="/output.css">
+</head>
+<body class="bg-gray-50 font-sans text-gray-800 antialiased min-h-screen">
+
+    <!-- Header / Navbar -->
+    <header class="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+            <h1 onclick="window.location.href='/'" class="text-2xl sm:text-3xl font-extrabold text-red-500 tracking-tight cursor-pointer">
+                airbnb
+            </h1>
+            <a href="/" class="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors">
+                ← Back to Home
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 py-12">
+        <!-- Banner Title -->
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">Host Management</h2>
+            <p class="text-gray-500 mt-2 text-base">Choose an action below to manage your Airbnb listings.</p>
+        </div>
+
+        <!-- Action Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <!-- Card 1: Add Home -->
+            <div class="bg-white rounded-2xl border border-gray-200 p-8 shadow-sm hover:shadow-md transition-shadow duration-200 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-red-50 text-red-500 flex items-center justify-center mb-5">
+                        <svg width="24" height="24" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Want to rent your home?</h3>
+                    <p class="text-sm text-gray-500 mt-2 leading-relaxed">
+                        List a new property with prices, photos, and location details for guests to discover.
+                    </p>
+                </div>
+                <div class="mt-8">
+                    <button 
+                        onclick="window.location.href='/add-home'"
+                        class="w-full bg-red-500 hover:bg-red-600 text-white font-semibold py-3 px-4 rounded-xl transition-colors duration-200 shadow-sm text-sm cursor-pointer">
+                        Add New Home
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 2: Remove Home -->
+            <div class="bg-white rounded-2xl border border-gray-200 p-8 shadow-sm hover:shadow-md transition-shadow duration-200 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-gray-100 text-gray-700 flex items-center justify-center mb-5">
+                        <svg width="24" height="24" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Want to remove your home?</h3>
+                    <p class="text-sm text-gray-500 mt-2 leading-relaxed">
+                        Manage or delete your active listings from the platform.
+                    </p>
+                </div>
+                <div class="mt-8">
+                    <button 
+                        onclick="window.location.href='/delete-home'"
+                        class="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 font-semibold py-3 px-4 rounded-xl transition-colors duration-200 text-sm cursor-pointer">
+                        Remove Listing
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
